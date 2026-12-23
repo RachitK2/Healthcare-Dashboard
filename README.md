@@ -2,8 +2,8 @@
  
 Why do patients miss medical appointments? This project analyses 110,521 appointments (29 April to 8 June 2016) from the Kaggle medical appointment no-show dataset, using MySQL and Power BI.
  
-![Dashboard](<img width="1102" height="617" alt="image" src="https://github.com/user-attachments/assets/3676130c-4a5b-4ddf-b9cb-12803329ea69" />
-)
+<img width="1102" height="617" alt="Dashboard" src="https://github.com/user-attachments/assets/3676130c-4a5b-4ddf-b9cb-12803329ea69" />
+
  
 ## Key findings
 - 20.19% of appointments were missed.
